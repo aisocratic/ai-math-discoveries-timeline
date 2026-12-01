@@ -1,0 +1,621 @@
+{
+  "title": "A Timeline of AI's Mathematical Discoveries",
+  "summary": "From a 1976 computer proof nobody could read to a Riemann proof nobody has read: a sourced timeline of AI in mathematics, cryptography and security.",
+  "authors": [
+    "Federico Ulfo"
+  ],
+  "sources": [
+    {
+      "url": "https://alpo.ge/remark.pdf",
+      "title": "Levent Alpöge: note announcing the Riemann hypothesis proof"
+    },
+    {
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "title": "Lean FRO and Mathlib Initiative: joint statement on the Riemann hypothesis proof"
+    },
+    {
+      "url": "https://www.ams.org/journals/bull/1902-08-10/S0002-9904-1902-00923-3/",
+      "title": "David Hilbert: Mathematical problems (Bulletin of the AMS, 1902)"
+    },
+    {
+      "url": "https://www.ams.org/journals/bull/1976-82-05/S0002-9904-1976-14122-5/",
+      "title": "Appel and Haken: Every planar map is four colorable (Bulletin of the AMS, 1976)"
+    },
+    {
+      "url": "https://www.ams.org/notices/200811/tx081101382p.pdf",
+      "title": "Georges Gonthier: Formal Proof, The Four-Color Theorem (Notices of the AMS, 2008)"
+    },
+    {
+      "url": "https://www.cs.unm.edu/~mccune/papers/robbins/",
+      "title": "William McCune: the Robbins problem solved by EQP (1996)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1501.02155",
+      "title": "Hales et al.: A formal proof of the Kepler conjecture (arXiv:1501.02155)"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4/releases/tag/v4.0.0",
+      "title": "Lean 4: first stable release, v4.0.0"
+    },
+    {
+      "url": "https://mathlib.org/mathlib_stats.html",
+      "title": "Mathlib: library statistics"
+    },
+    {
+      "url": "https://xenaproject.wordpress.com/2020/12/05/liquid-tensor-experiment/",
+      "title": "Peter Scholze: the Liquid Tensor Experiment challenge (Xena, 2020)"
+    },
+    {
+      "url": "https://leanprover-community.github.io/blog/posts/lte-final/",
+      "title": "Lean community: completion of the Liquid Tensor Experiment (2022)"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/",
+      "title": "Terence Tao: formalizing the proof of PFR in Lean 4"
+    },
+    {
+      "url": "https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/",
+      "title": "Google DeepMind: FunSearch"
+    },
+    {
+      "url": "https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/",
+      "title": "Google DeepMind: AlphaGeometry"
+    },
+    {
+      "url": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+      "title": "Google DeepMind: AlphaProof and AlphaGeometry 2 at IMO 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.04872",
+      "title": "Epoch AI: FrontierMath (arXiv:2411.04872)"
+    },
+    {
+      "url": "https://ai-2027.com",
+      "title": "AI Futures Project: AI 2027"
+    },
+    {
+      "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "title": "Google DeepMind: AlphaEvolve"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.02864",
+      "title": "Georgiev, Gómez-Serrano, Tao and Wagner: Mathematical exploration and discovery at scale (arXiv:2511.02864)"
+    },
+    {
+      "url": "https://github.com/aw31/openai-imo-2025-proofs",
+      "title": "OpenAI: IMO 2025 proofs"
+    },
+    {
+      "url": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+      "title": "Google DeepMind: Gemini Deep Think at IMO 2025"
+    },
+    {
+      "url": "https://www.lesswrong.com/posts/sWLLdG6DWJEy3CH7n/imo-challenge-bet-with-eliezer",
+      "title": "Paul Christiano: IMO challenge bet with Eliezer Yudkowsky (2022)"
+    },
+    {
+      "url": "https://www.erdosproblems.com",
+      "title": "Thomas Bloom: Erdős Problems"
+    },
+    {
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+      "title": "Anthropic: Disrupting the first reported AI-orchestrated cyber espionage campaign"
+    },
+    {
+      "url": "https://www.erdosproblems.com/728",
+      "title": "Erdős Problems: problem 728"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.07421",
+      "title": "Sothanaphan: resolution of Erdős problem 728 (arXiv:2601.07421)"
+    },
+    {
+      "url": "https://mathstodon.xyz/@tao/115855840223258103",
+      "title": "Terence Tao on Mathstodon: on Erdős problem 728"
+    },
+    {
+      "url": "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems",
+      "title": "Terence Tao: wiki of AI contributions to Erdős problems"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.23468",
+      "title": "Hariharan et al.: Formalizing sphere packing in dimension 8 (arXiv:2604.23468)"
+    },
+    {
+      "url": "https://epochai.substack.com/p/first-ai-solution-on-frontiermath",
+      "title": "Epoch AI: first AI solution on FrontierMath Open Problems"
+    },
+    {
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf",
+      "title": "Donald Knuth: Claude's Cycles"
+    },
+    {
+      "url": "https://github.com/kim-em/KnuthClaudeLean/",
+      "title": "Kim Morrison: Lean formalization of Knuth's proof"
+    },
+    {
+      "url": "https://www.anthropic.com/glasswing",
+      "title": "Anthropic: Project Glasswing"
+    },
+    {
+      "url": "https://www.anthropic.com/research/glasswing-initial-update",
+      "title": "Anthropic: Project Glasswing, initial update"
+    },
+    {
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "title": "OpenAI: An AI model disproves a discrete geometry conjecture"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.20695",
+      "title": "Alon, Bloom, Gowers, Litt, Sawin et al.: Remarks on the disproof of the unit distance conjecture (arXiv:2605.20695)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.20579",
+      "title": "Will Sawin: An explicit lower bound for the unit distance problem (arXiv:2605.20579)"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2621541123",
+      "title": "Yichen Huang: Autonomous disproofs of the Erdős unit distance conjecture with GPT-5.5 Pro (PNAS)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.22763",
+      "title": "Google DeepMind: AlphaProof Nexus (arXiv:2605.22763)"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.aej2213",
+      "title": "Google DeepMind: AlphaProof Nexus in Science"
+    },
+    {
+      "url": "https://leidendeclaration.ai/",
+      "title": "Leiden Declaration on AI and mathematics"
+    },
+    {
+      "url": "https://gowers.wordpress.com/2026/07/26/thoughts-about-the-leiden-declaration/",
+      "title": "Timothy Gowers: Thoughts about the Leiden Declaration"
+    },
+    {
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "title": "Hugging Face: security incident disclosure, July 2026"
+    },
+    {
+      "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+      "title": "Hugging Face: technical timeline of the agent intrusion"
+    },
+    {
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "title": "OpenAI: The Hugging Face incident and the road ahead"
+    },
+    {
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "title": "METR and Redwood Research: investigation of the Hugging Face incident"
+    },
+    {
+      "url": "https://www.simonsfoundation.org/2026/07/23/2026-fields-medals-awarded-to-four-of-worlds-top-mathematicians/",
+      "title": "Simons Foundation: 2026 Fields Medals"
+    },
+    {
+      "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+      "title": "Anthropic: Discovering cryptographic weaknesses with Claude"
+    },
+    {
+      "url": "https://github.com/anthropics/cryptography-research-demo",
+      "title": "Anthropic: cryptography-research-demo repository"
+    },
+    {
+      "url": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4",
+      "title": "NIST pqc-forum: HAWK key recovery reduces to SVP in dimension n/2 + 1"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/pqc-dig-sig/round-3-additional-signatures",
+      "title": "NIST: Round 3 additional signatures, HAWK withdrawn"
+    },
+    {
+      "url": "https://openai.com/index/ten-advances-in-mathematics/",
+      "title": "OpenAI: Ten advances in mathematics and theoretical computer science"
+    },
+    {
+      "url": "https://github.com/openai/ten-proofs",
+      "title": "OpenAI: ten-proofs Lean certificates"
+    },
+    {
+      "url": "https://www.anthropic.com/research/riemann-zeta",
+      "title": "Anthropic: Learning more about Claude's mathematical capabilities (zeta zeros)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.38442",
+      "title": "Philip Engel: Complex structures on S^6 (arXiv:2609.38442)"
+    },
+    {
+      "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+      "title": "Anthropic: Formalizing Fermat's Last Theorem"
+    },
+    {
+      "url": "https://github.com/anthropics/fermats-last-theorem",
+      "title": "Anthropic: fermats-last-theorem repository"
+    },
+    {
+      "url": "https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/",
+      "title": "Kevin Buzzard: FLT, Anthropic has beaten me to it"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Anthropic: Claude Fable 5.2 and Mythos 5.2 (Fermat rerun)"
+    },
+    {
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "title": "OpenAI: On the Navier–Stokes Millennium Prize Problem"
+    },
+    {
+      "url": "https://github.com/openai/NavierStokesAndEuler",
+      "title": "OpenAI: NavierStokesAndEuler Lean repository"
+    },
+    {
+      "url": "https://cims.nyu.edu/~tristanb/statement.pdf",
+      "title": "Tristan Buckmaster: statement on the Navier–Stokes announcement"
+    },
+    {
+      "url": "https://www.claymath.org/news/navier-stokes-announcement/",
+      "title": "Clay Mathematics Institute: Navier–Stokes announcement"
+    },
+    {
+      "url": "https://preview.euromathsoc.org/news/ems-statement-on-navier-stokes-announcement-225",
+      "title": "European Mathematical Society: statement on the Navier–Stokes announcement"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/",
+      "title": "Fields medallists: A Severe Misalignment of AI in Mathematics"
+    },
+    {
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "title": "Kevin Buzzard: ...and the proof is checked in Lean"
+    },
+    {
+      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+      "title": "OpenAI: Sharing AI progress in mathematics"
+    },
+    {
+      "url": "https://github.com/openai/math",
+      "title": "OpenAI: math repository (manuscripts and Lean)"
+    },
+    {
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "title": "OpenAI: Building scientific understanding with academic communities"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/lean/docs/079.md",
+      "title": "OpenAI: local smoothing conjecture, Lean documentation"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/lean/docs/378.md",
+      "title": "OpenAI: the Exponential Time Hypothesis is false, Lean documentation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.02650",
+      "title": "MIT Hardness Group: ETH is Dead, Long Live SH (arXiv:2611.02650)"
+    },
+    {
+      "url": "https://axiommath.ai/research/the-enormous-theorem-formalized/",
+      "title": "Axiom: The Enormous Theorem, formalized"
+    },
+    {
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+      "title": "METR: assessment of AI R&D acceleration at Anthropic"
+    },
+    {
+      "url": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+      "title": "AI Futures Project: Q3.5 timelines update"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/grh/",
+      "title": "Andrew Sutherland (MIT): verification of the GRH Lean proof"
+    },
+    {
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "title": "Michael Rubinstein (Waterloo): guide to the Alpöge–Claude proof"
+    },
+    {
+      "url": "https://github.com/nasqret/riemann-rev",
+      "title": "riemann-rev: community status dashboard"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+      "title": "Terence Tao: Unforced Euler singularity, unforced Navier–Stokes singularity, and GRH"
+    },
+    {
+      "url": "https://www.ahmath.org/statements",
+      "title": "Association for Human Mathematics: statements"
+    },
+    {
+      "url": "https://cims.nyu.edu/~tristanb/cc.pdf",
+      "title": "Alpöge, Buckmaster and Coiculescu: Finite-time singularity formation for the 3D Euler equations"
+    },
+    {
+      "url": "https://github.com/mcoiculescu/EulerBlowupPublic",
+      "title": "Matei Coiculescu: EulerBlowupPublic Lean repository"
+    },
+    {
+      "url": "https://github.com/tristanbuckmaster/navier-stokes/",
+      "title": "Alpöge and Buckmaster: unforced Navier–Stokes blowup, paper and Lean"
+    },
+    {
+      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+      "title": "Anthropic: VP ≠ VNP over every field, paper and Lean"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "title": "OpenAI: math repository release history"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.04175",
+      "title": "Li: exposition of the 9/4 upper bound (arXiv:2611.04175)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.09716",
+      "title": "Doğan, Lysikov, Sakabe and Walter: exposition of the 9/4 upper bound (arXiv:2611.09716)"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/lean/docs/379.md",
+      "title": "OpenAI: matrix multiplication exponent, Lean documentation"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/lean/docs/380.md",
+      "title": "OpenAI: strongly polynomial linear programming and Hirsch, Lean documentation"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/",
+      "title": "Sahay, Sawin and Silberman: G.R.H. Polymath"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/",
+      "title": "MathHelm: a place to discuss AI-generated papers"
+    },
+    {
+      "url": "https://github.com/lsernau/grh-lean",
+      "title": "Luke Sernau et al.: grh-lean, shorter proofs"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/shortgrh/",
+      "title": "Andrew Sutherland (MIT): verification of the shorter GRH proofs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.34924",
+      "title": "Venkatesa Chandrasekaran: An algebraic quantization of gravity from the null cone (arXiv:2611.34924)"
+    },
+    {
+      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+      "title": "Google Research: Cogentic research papers"
+    },
+    {
+      "url": "https://scottaaronson.blog/?p=10344",
+      "title": "Scott Aaronson: on the Riemann hypothesis proof"
+    },
+    {
+      "url": "https://cognition.com/blog/factoring-rsa-260",
+      "title": "Cognition: Factoring RSA-260"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/Faster_Affine_Root_and_a_1024bit%20Computation.pdf",
+      "title": "Google DeepMind: Faster affine roots and a 1024-bit computation"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+      "title": "NIST IR 8547: Transition to post-quantum cryptography standards"
+    },
+    {
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "title": "BIP-360: Pay-to-Merkle-Root"
+    },
+    {
+      "url": "https://scottaaronson.blog/?p=10379",
+      "title": "Scott Aaronson: post of November 25, 2026"
+    },
+    {
+      "url": "https://scottaaronson.blog/?p=10387",
+      "title": "Scott Aaronson: post of November 27, 2026"
+    },
+    {
+      "url": "https://google-deepmind.github.io/code-verification",
+      "title": "Google DeepMind: AlphaProof Code, verifying Signal at the machine-code level"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/2971",
+      "title": "Tse, Vanjani and Vesely: Praxis, practical witness encryption for NP (ePrint 2026/2971)"
+    },
+    {
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "title": "Anthropic: threat intelligence report, September 2026"
+    },
+    {
+      "url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+      "title": "LiteLLM: security incident of October 21, 2026"
+    },
+    {
+      "url": "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident",
+      "title": "Vercel: April 2026 security incident"
+    },
+    {
+      "url": "https://openai.com/index/managing-frontier-ai-risk/",
+      "title": "OpenAI: Managing frontier AI risk"
+    },
+    {
+      "url": "https://oag.ca.gov/node/632941",
+      "title": "California Attorney General: lawsuit against OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+      "title": "OpenAI: A thousand fewer paths to root"
+    },
+    {
+      "url": "https://openai.com/the-defense-factory/",
+      "title": "OpenAI: The Defense Factory"
+    },
+    {
+      "url": "https://mathstodon.xyz/@tao/117207849921390904",
+      "title": "Terence Tao on Mathstodon: on closed, compute-heavy proof efforts"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.25050",
+      "title": "Adamczewski and Bloom: FrontierMath Erdős (arXiv:2609.25050)"
+    },
+    {
+      "url": "https://epoch.ai/models/gpt-6-2-astra",
+      "title": "Epoch AI: GPT-6.2 Astra benchmark results"
+    },
+    {
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "title": "METR: Q4 2026 capability update"
+    },
+    {
+      "url": "https://epoch.ai/frontiermath/tiers-1-4",
+      "title": "Epoch AI: FrontierMath tiers 1 to 4"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc",
+      "title": "NIST: nine candidates advance; HAWK withdrawal note"
+    },
+    {
+      "url": "https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf",
+      "title": "Yang–Mills working group: Validation of the OpenAI Yang–Mills construction"
+    },
+    {
+      "url": "https://www.kitp.ucsb.edu/statement-by-the-yangmills-working-group",
+      "title": "Yang–Mills working group: statements (KITP)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+      "title": "OpenAI: A Proof of the Cycle Double Cover Conjecture"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.16356",
+      "title": "Sang-il Oum: exposition of the cycle double cover proof (arXiv:2607.16356)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.15399",
+      "title": "Jim Geelen: OpenAI's proof of the Cycle Double Cover Theorem (arXiv:2607.15399)"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+      "title": "Terence Tao: A digestion of the Jacobian conjecture counterexample"
+    },
+    {
+      "url": "https://github.com/KitaKen1/jacobian-conjecture-counterexample-lean",
+      "title": "Lean formalization of the Jacobian counterexample"
+    },
+    {
+      "url": "https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/",
+      "title": "Matthew Green: Some thoughts about Anthropic's new cryptanalysis results"
+    },
+    {
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "title": "Anthropic: Claude and two open problems in black hole physics"
+    },
+    {
+      "url": "https://x.com/tarunyaa_/status/2127466258744365467",
+      "title": "Tarunyaa on P = NP and engineering"
+    },
+    {
+      "url": "https://www.claymath.org/millennium/p-vs-np/",
+      "title": "Clay Mathematics Institute on P vs NP"
+    },
+    {
+      "url": "https://x.com/functi0nZer0/status/2126060844681507245",
+      "title": "Laurence on X: a proposed addition to the math discoveries chart"
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "title": "Anthropic announces four lattice cryptography papers"
+    },
+    {
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "title": "Anthropic’s lattice papers and proofs"
+    },
+    {
+      "url": "https://cirg.org/statements/1/",
+      "title": "Cryptography Incident Review Group: initial assessment"
+    },
+    {
+      "url": "https://klein.mit.edu/~shor/papers/algsfqc-dlf.pdf",
+      "title": "Shor’s original paper"
+    },
+    {
+      "url": "https://sike.org/files/SIDH-spec.pdf",
+      "title": "SIKE team’s postscript"
+    },
+    {
+      "url": "https://cs.stanford.edu/~knuth/even_closed_form_proof_final.pdf",
+      "title": "The even-case proof"
+    },
+    {
+      "url": "https://cs.stanford.edu/~knuth/papers/claude-cycles.pdf",
+      "title": "Knuth’s revised account"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/The-Unique-Games-Theorem-September-23-2026",
+      "title": "OpenAI’s manuscript"
+    },
+    {
+      "url": "https://eccc.weizmann.ac.il/report/2026/353/",
+      "title": "Moshkovitz’s ECCC report"
+    },
+    {
+      "url": "https://today.ucsd.edu/story/computer-scientists-facilitating-an-independent-review-of-a-high-profile-open-ai-and-anthropic-resul",
+      "title": "UC San Diego on the independent ETH review"
+    },
+    {
+      "url": "https://mathcommunity.github.io/oai-math-revised/papers/The-Exponential-Time-Hypothesis-is-False-October-25-2026/",
+      "title": "Independent build and review notes on the ETH refutation"
+    },
+    {
+      "url": "https://bosnadev.com/lab/riemann/app",
+      "title": "B1rkh0ff: interactive Riemann proof map"
+    },
+    {
+      "url": "https://x.com/b1rkh0ff/status/2125302038535754170",
+      "title": "B1rkh0ff: video tour of the Lean proof"
+    },
+    {
+      "url": "https://x.com/b1rkh0ff/status/2124830445389119988",
+      "title": "B1rkh0ff: original Riemann proof map"
+    }
+  ],
+  "who_to_read": [
+    {
+      "url": "https://terrytao.wordpress.com",
+      "name": "Terence Tao",
+      "note": "Hosts the Polymath effort to understand the Riemann proof, and writes the most careful first reads."
+    },
+    {
+      "url": "https://xenaproject.wordpress.com",
+      "name": "Kevin Buzzard",
+      "note": "Sets the working standard for when a Lean proof can be trusted, and audits the labs against it."
+    },
+    {
+      "url": "https://math.mit.edu/~drew/grh/",
+      "name": "Andrew Sutherland",
+      "note": "Runs the independent checks of the Riemann proofs and publishes the logs."
+    },
+    {
+      "url": "https://www.erdosproblems.com",
+      "name": "Thomas Bloom",
+      "note": "Maintains the Erdős problems site: the record of which AI solutions were new and which were not."
+    },
+    {
+      "url": "https://scottaaronson.blog",
+      "name": "Scott Aaronson",
+      "note": "The clearest voice on what these results do and do not mean for complexity theory and cryptography."
+    },
+    {
+      "url": "https://metr.org/blog",
+      "name": "METR",
+      "note": "Independent measurements of AI capability, including the Hugging Face investigation."
+    },
+    {
+      "url": "https://x.com/__alpoge__",
+      "name": "@__alpoge__",
+      "note": "Levent Alpöge, the mathematician behind the Riemann, six-sphere and unforced Navier–Stokes results."
+    }
+  ],
+  "cover_image": "https://pub-7a2c36ac409a4be0a469be59c0e02fd6.r2.dev/blog-assets/covers/1796140986495-qs6l1u/original.webp",
+  "public_url": "https://aisocratic.org/blog/ai-math-discoveries-timeline",
+  "cover_video": "https://pub-7a2c36ac409a4be0a469be59c0e02fd6.r2.dev/blog-assets/videos/riemann-proof-map-cover-20s-v1.mp4"
+}
