@@ -1,4 +1,3 @@
-import { createHash } from "node:crypto"
 import { readFile, readdir } from "node:fs/promises"
 import { extname } from "node:path"
 import { PutObjectCommand, S3Client } from "@aws-sdk/client-s3"
@@ -20,7 +19,6 @@ for (const path of [...assets.map(file => "assets/" + file), "article.md", "arti
     Bucket: process.env.R2_BUCKET,
     Key: "editorial/ai-math-discoveries-timeline/" + path,
     Body: body, ContentType: types[extname(path)],
-    ContentMD5: createHash("md5").update(body).digest("base64"),
     CacheControl: path.startsWith("assets/") ? "public, max-age=31536000, immutable" : "no-cache",
   }))
 }
