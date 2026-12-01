@@ -3,9 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vite build"
+    "build": "vite build",
+    "publish:page": "node scripts/publish.mjs"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1183.0",
     "@radix-ui/react-tooltip": "^1.4.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.85.0",
