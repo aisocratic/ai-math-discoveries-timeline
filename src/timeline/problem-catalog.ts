@@ -16,7 +16,7 @@ const PROBLEM_QUESTIONS = {
   "Navier–Stokes": "Can the velocity of a smooth three-dimensional fluid become unbounded in finite time?",
   "Riemann": "Does every nontrivial zero of the Riemann zeta function have real part one half?",
   "Exponential Time Hypothesis": "Can every 3-SAT instance be solved in subexponential time in the number of variables?",
-  "Yang–Mills": "Can one construct a four-dimensional quantum Yang–Mills theory and prove it has a positive mass gap?",
+  "Yang–Mills": "Can one construct four-dimensional quantum Yang–Mills — the continuum limit of the asymptotically free gauge theory — and prove it has a positive mass gap?",
   "VP vs VNP": "Does every polynomial family in VNP have polynomial-size arithmetic circuits?",
   "Matrix multiplication": "How few arithmetic operations suffice to multiply two large square matrices?",
   "Linear programming": "Can a linear program be solved in a number of arithmetic steps polynomial in its dimensions, independent of coefficient sizes?",

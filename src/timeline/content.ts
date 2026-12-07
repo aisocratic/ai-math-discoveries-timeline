@@ -114,7 +114,6 @@ const SUBHEADINGS = [
   ["On October 6 OpenAI", "Quasi-Riemann Hypothesis"],
   ["**Harmonic analysis.**", "Local Smoothing Conjecture"],
   ["**Complexity theory.**", "Exponential Time Hypothesis"],
-  ["**Quantum field theory.**", "Yang–Mills Existence and Mass Gap"],
   ["**VP ≠ VNP, twice.**", "VP versus VNP"],
   ["**The matrix multiplication exponent.**", "Matrix Multiplication Exponent"],
   ["**Linear programming.**", "Strongly Polynomial Linear Programming"],

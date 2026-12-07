@@ -516,4 +516,104 @@ const lattices: Explainer = {
   },
 }
 
-export { eth, lattices, linearProgramming, matrixMult, pVsNp, riemann, uniqueGames, vpVnp }
+/* ── Yang–Mills ───────────────────────────────────────────────────────── */
+
+function latticeN(progress: number): number {
+  return Math.round(lerp(3, 11, ease(progress)))
+}
+
+function drawLattice(ctx: Ctx, x: number, y: number, size: number, n: number, alpha: number): void {
+  const cell = size / n
+  for (let col = 0; col < n; col += 1) {
+    for (let row = 0; row < n; row += 1) {
+      const px = x + col * cell
+      const py = y + row * cell
+      box(ctx, px, py, cell - 1.2, cell - 1.2, { color: C.teal, line: 1.15, alpha: alpha * 0.85 })
+      if (rand(col * 17 + row * 9) > 0.62) {
+        const inset = cell * 0.22
+        box(ctx, px + inset, py + inset, cell - inset * 2 - 1.2, cell - inset * 2 - 1.2, {
+          color: C.teal, line: 1, alpha: alpha * 0.45,
+        })
+      }
+    }
+  }
+}
+
+const YM_RG: Point[] = Array.from({ length: 48 }, (_, index) => {
+  const t = index / 47
+  const g = 0.12 + 0.78 / Math.sqrt(0.18 + t * 3.4)
+  return [352 + t * 240, 292 - g * 200]
+})
+
+function drawSpectrum(ctx: Ctx, x: number, alpha: number, gap: number): void {
+  const levels = [292, 268, 188, 164, 142, 122]
+  text(ctx, "energy", x, 86, { size: 10, color: C.dim, alpha, align: "left" })
+  seg(ctx, x, 300, x, 96, { color: C.mute, width: 1.2, alpha })
+  for (const [index, y] of levels.entries()) {
+    const at = ease(span(alpha, index * 0.08, index * 0.08 + 0.25))
+    const inGap = index === 1
+    if (inGap) {
+      seg(ctx, x + 10, y, x + 118, y, { color: C.rose, width: 1.4, dash: [4, 5], alpha: at * gap })
+      continue
+    }
+    const isVacuum = index === 0
+    seg(ctx, x + 10, y, x + 118, y, { color: isVacuum ? C.ink : C.violet, width: isVacuum ? 2.4 : 1.8, alpha: at })
+  }
+  const brace = ease(gap)
+  seg(ctx, x + 132, 268, x + 132, 188, { color: C.rose, width: 2, alpha: brace })
+  text(ctx, "Δ", x + 148, 228, { font: "serif", size: 22, color: C.rose, alpha: brace })
+  text(ctx, "unproved", x + 148, 248, { size: 10, color: C.rose, alpha: brace * 0.9 })
+  text(ctx, "vacuum", x + 64, 312, { size: 10, color: C.dim, alpha })
+}
+
+const yangMills: Explainer = {
+  label: "A gauge lattice shrinking toward the continuum, an RG coupling that never becomes explicit, a missing mass gap, and a tick on axioms that is not the physical theory",
+  scenes: [
+    { caption: "Yang–Mills starts on a lattice. The physical theory is the continuum limit: spacing to zero, with the right ultraviolet.", seconds: 5 },
+    { caption: "That limit is an RG flow. The coupling should run, weak at short distances. The public proof does not make this explicit.", seconds: 5.5 },
+    { caption: "Clay asks for a mass gap: a finite distance from the vacuum to the lightest excitation. Not claimed, not proved.", seconds: 5 },
+    { caption: "Axioms can be checked. That is not the Yang–Mills of physics. Lean is the wrong certificate.", seconds: 5.5 },
+  ],
+  draw(frame) {
+    const { ctx, on } = frame
+    const lattice = ease(on(0))
+    const n = latticeN(ease(span(on(0), 0.15, 1)))
+    const fadeLattice = 1 - 0.55 * ease(on(3))
+    drawLattice(ctx, 28, 72, 250, n, lattice * fadeLattice)
+    text(ctx, "lattice", 153, 52, { size: 11, color: C.dim, alpha: lattice * fadeLattice })
+    text(ctx, `a → 0  ·  ${n}×${n}`, 153, 338, { size: 12, color: C.teal, alpha: lattice * fadeLattice })
+
+    const rg = on(1) * (1 - ease(on(2)))
+    axes(ctx, 352, 292, 248, 204, ease(rg * 3))
+    text(ctx, "g", 352, 76, { align: "left", size: 10, color: C.dim, alpha: ease(rg * 3) })
+    text(ctx, "short distance →", 560, 312, { size: 10, color: C.dim, alpha: ease(rg * 3) })
+    path(ctx, YM_RG, { color: C.orange, width: 2.4, dash: [5, 6], p: ease(rg), alpha: 0.55 })
+    text(ctx, "RG running", 500, 126, { size: 12, color: C.orange, alpha: span(rg, 0.35, 0.7) })
+    text(ctx, "not in the proof", 500, 146, { size: 11, color: C.amber, alpha: span(rg, 0.5, 0.85) })
+
+    const spec = on(2) * (1 - ease(on(3)))
+    drawSpectrum(ctx, 360, spec, on(2))
+
+    const verdict = ease(on(3))
+    const rows = [
+      ["Axioms", "checked", C.green],
+      ["UV completion", "unidentified", C.amber],
+      ["RG flow", "not explicit", C.amber],
+      ["Mass gap Δ", "unproved", C.rose],
+    ] as const
+    for (const [index, [label, verdictLabel, color]] of rows.entries()) {
+      const at = ease(span(verdict, index * 0.12, index * 0.12 + 0.35))
+      const y = 108 + index * 52
+      box(ctx, 348, y - 18, 260, 42, { color: C.faint, alpha: at * 0.9, radius: 6 })
+      if (index === 0) {
+        check(ctx, 372, y, 8, { alpha: at })
+      } else {
+        dot(ctx, 372, y, 5, { color, alpha: at, ring: 2 })
+      }
+      text(ctx, label, 394, y - 7, { align: "left", size: 13, alpha: at })
+      text(ctx, verdictLabel, 394, y + 10, { align: "left", size: 11, color, alpha: at })
+    }
+  },
+}
+
+export { eth, lattices, linearProgramming, matrixMult, pVsNp, riemann, uniqueGames, vpVnp, yangMills }
