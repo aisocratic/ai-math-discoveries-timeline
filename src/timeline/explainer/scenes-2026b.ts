@@ -539,11 +539,33 @@ function drawLattice(ctx: Ctx, x: number, y: number, size: number, n: number, al
   }
 }
 
-const YM_RG: Point[] = Array.from({ length: 48 }, (_, index) => {
-  const t = index / 47
-  const g = 0.12 + 0.78 / Math.sqrt(0.18 + t * 3.4)
-  return [352 + t * 240, 292 - g * 200]
+const RG_X = 352
+const RG_Y = 292
+const RG_W = 248
+const RG_H = 204
+/** Keep the stroke inside the axes: the IR end is steep and used to cross the y-axis. */
+const RG_PAD = 12
+
+const YM_RG: Point[] = Array.from({ length: 56 }, (_, index) => {
+  const t = index / 55
+  const g = 1 / Math.sqrt(0.5 + 2.4 * t)
+  const gIR = 1 / Math.sqrt(0.5)
+  const gUV = 1 / Math.sqrt(0.5 + 2.4)
+  const u = (g - gUV) / (gIR - gUV)
+  return [
+    RG_X + RG_PAD + t * (RG_W - 2 * RG_PAD),
+    RG_Y - RG_PAD - u * (RG_H - 2 * RG_PAD),
+  ]
 })
+
+function clipRgPlot(ctx: Ctx, draw: () => void): void {
+  ctx.save()
+  ctx.beginPath()
+  ctx.rect(RG_X + 1.2, RG_Y - RG_H + 1.2, RG_W - 1.2, RG_H - 1.2)
+  ctx.clip()
+  draw()
+  ctx.restore()
+}
 
 function drawSpectrum(ctx: Ctx, x: number, alpha: number, gap: number): void {
   const levels = [292, 268, 188, 164, 142, 122]
@@ -584,10 +606,12 @@ const yangMills: Explainer = {
     text(ctx, `a → 0  ·  ${n}×${n}`, 153, 338, { size: 12, color: C.teal, alpha: lattice * fadeLattice })
 
     const rg = on(1) * (1 - ease(on(2)))
-    axes(ctx, 352, 292, 248, 204, ease(rg * 3))
-    text(ctx, "g", 352, 76, { align: "left", size: 10, color: C.dim, alpha: ease(rg * 3) })
-    text(ctx, "short distance →", 560, 312, { size: 10, color: C.dim, alpha: ease(rg * 3) })
-    path(ctx, YM_RG, { color: C.orange, width: 2.4, dash: [5, 6], p: ease(rg), alpha: 0.55 })
+    axes(ctx, RG_X, RG_Y, RG_W, RG_H, ease(rg * 3))
+    text(ctx, "g", RG_X, RG_Y - RG_H - 12, { align: "left", size: 10, color: C.dim, alpha: ease(rg * 3) })
+    text(ctx, "short distance →", RG_X + RG_W - 8, RG_Y + 20, { size: 10, color: C.dim, alpha: ease(rg * 3) })
+    clipRgPlot(ctx, () => {
+      path(ctx, YM_RG, { color: C.orange, width: 2.4, dash: [5, 6], p: ease(rg), alpha: 0.7 })
+    })
     text(ctx, "RG running", 500, 126, { size: 12, color: C.orange, alpha: span(rg, 0.35, 0.7) })
     text(ctx, "not in the proof", 500, 146, { size: 11, color: C.amber, alpha: span(rg, 0.5, 0.85) })
 
