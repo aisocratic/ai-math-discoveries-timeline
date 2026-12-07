@@ -192,7 +192,7 @@ const MATH_EVENTS: readonly MathEvent[] = [
     year: 2026,
     status: "claimed",
     results: [
-      { name: "Yang–Mills", scope: "Not the physical theory", result: "Axioms claimed; UV and RG unidentified; mass gap open", passage: "On October 26 OpenAI handed a claimed existence proof", duration: "Millennium problem since 2000" },
+      { name: "Yang–Mills", scope: "Mass gap open", result: "Wilson scaling limit; OPE unmatched to PT; mass gap open", passage: "On October 26 OpenAI handed a claimed existence proof", duration: "Millennium problem since 2000" },
     ],
   },
   {

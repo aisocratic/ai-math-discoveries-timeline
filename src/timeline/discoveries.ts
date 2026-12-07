@@ -216,11 +216,11 @@ const CARDS: Record<string, Record<string, Card>> = {
   "november-10-2026-yangmills-a-construction-not-the-theory": {
     "Yang–Mills": {
       kind: "full", title: "Yang–Mills Existence and Mass Gap", film: "yang-mills", era: "partial",
-      hard: "The classical theory is easy to write down. Defining it as a four-dimensional quantum theory means taking a continuum limit whose short-distance coupling runs as the perturbative gauge theory does, then showing the infrared has a mass gap. That renormalization-group account is the problem.",
-      means: "Clay asks for continuum Yang–Mills with a strictly positive mass gap. A construction that satisfies a list of axioms, without the ultraviolet completion or the running of the coupling, is not that theory, and it does not produce the gap.",
-      how: "OpenAI handed a construction to a committee chaired by David Gross. The committee says the axioms hold, claims no mass gap, and does not yet fully understand the proof. The public write-up does not identify the ultraviolet completion or make the RG flow explicit.",
-      changes: "A kernel can certify axioms. Physicists are not waiting for that. They are waiting for a theory whose short-distance coupling runs as Yang–Mills, and then a gap. The Millennium problem stays open. More Lean would not move it.",
-      reaction: { who: "Yang–Mills working group", text: "The construction satisfies the standard axioms. No mass gap is claimed, and the committee does not yet fully understand the proof.", href: "https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf" },
+      hard: "The classical theory is easy to write down. Defining it as a four-dimensional quantum theory means a continuum limit whose short-distance coupling runs as the perturbative gauge theory does, then a mass gap in the infrared. That identification is the problem.",
+      means: "Clay asks for continuum Yang–Mills with a strictly positive mass gap. A Wightman theory obtained as a Wilson scaling limit, with a one-loop running but an OPE unmatched to perturbation theory and no unique infinite-volume limit, is not that result.",
+      how: "OpenAI handed a construction to a committee chaired by David Gross. The 10 November assessment finds a Wightman QFT as a scaling limit of Wilson lattice gauge theory, a one-loop running of the coupling, and an OPE with error bounds. It does not match the OPE to perturbation theory, does not prove uniqueness of the infinite-volume limit, claims no mass gap, and does not yet fully understand the proof.",
+      changes: "A kernel can certify axioms. Gross’s group calls the short-distance evidence substantial. Physicists are waiting for an RG account they can read, an OPE that matches perturbation theory, and a gap. The Millennium problem stays open. More Lean would not move it.",
+      reaction: { who: "Yang–Mills working group", text: "A Wightman theory as a Wilson scaling limit. No unique infinite-volume limit, no mass gap, and the committee does not yet fully understand the proof.", href: "https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf" },
     },
   },
   "november-20-2026-the-riemann-hypothesis": {

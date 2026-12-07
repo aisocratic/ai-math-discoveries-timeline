@@ -543,18 +543,21 @@ const RG_X = 352
 const RG_Y = 292
 const RG_W = 248
 const RG_H = 204
-/** Keep the stroke inside the axes: the IR end is steep and used to cross the y-axis. */
-const RG_PAD = 12
+/** Inset on the IR end so the stroke stays right of the y-axis; run almost to the UV axis. */
+const RG_PAD_L = 14
+const RG_PAD_R = 4
+const RG_PAD_Y = 16
 
-const YM_RG: Point[] = Array.from({ length: 56 }, (_, index) => {
-  const t = index / 55
-  const g = 1 / Math.sqrt(0.5 + 2.4 * t)
-  const gIR = 1 / Math.sqrt(0.5)
-  const gUV = 1 / Math.sqrt(0.5 + 2.4)
+const YM_RG: Point[] = Array.from({ length: 72 }, (_, index) => {
+  const t = index / 71
+  const logMu = 0.42 + t * 2.15
+  const g = 1 / Math.sqrt(logMu)
+  const gIR = 1 / Math.sqrt(0.42)
+  const gUV = 1 / Math.sqrt(0.42 + 2.15)
   const u = (g - gUV) / (gIR - gUV)
   return [
-    RG_X + RG_PAD + t * (RG_W - 2 * RG_PAD),
-    RG_Y - RG_PAD - u * (RG_H - 2 * RG_PAD),
+    RG_X + RG_PAD_L + t * (RG_W - RG_PAD_L - RG_PAD_R),
+    RG_Y - RG_PAD_Y - (0.12 + 0.88 * u) * (RG_H - 2 * RG_PAD_Y),
   ]
 })
 
@@ -589,10 +592,10 @@ function drawSpectrum(ctx: Ctx, x: number, alpha: number, gap: number): void {
 }
 
 const yangMills: Explainer = {
-  label: "A gauge lattice shrinking toward the continuum, an RG coupling that never becomes explicit, a missing mass gap, and a tick on axioms that is not the physical theory",
+  label: "A Wilson lattice shrinking toward the continuum, a one-loop RG running across the plot, a missing mass gap, and a tick on axioms that is not the physical theory",
   scenes: [
-    { caption: "Yang–Mills starts on a lattice. The physical theory is the continuum limit: spacing to zero, with the right ultraviolet.", seconds: 5 },
-    { caption: "That limit is an RG flow. The coupling should run, weak at short distances. The public proof does not make this explicit.", seconds: 5.5 },
+    { caption: "Yang–Mills starts on a lattice. Gross’s assessment takes the continuum as a scaling limit of Wilson lattice gauge theory.", seconds: 5 },
+    { caption: "A one-loop running is in the assessment. The OPE is not matched to perturbation theory, and the RG coefficients are not explicit.", seconds: 6 },
     { caption: "Clay asks for a mass gap: a finite distance from the vacuum to the lightest excitation. Not claimed, not proved.", seconds: 5 },
     { caption: "Axioms can be checked. That is not the Yang–Mills of physics. Lean is the wrong certificate.", seconds: 5.5 },
   ],
@@ -606,14 +609,19 @@ const yangMills: Explainer = {
     text(ctx, `a → 0  ·  ${n}×${n}`, 153, 338, { size: 12, color: C.teal, alpha: lattice * fadeLattice })
 
     const rg = on(1) * (1 - ease(on(2)))
-    axes(ctx, RG_X, RG_Y, RG_W, RG_H, ease(rg * 3))
-    text(ctx, "g", RG_X, RG_Y - RG_H - 12, { align: "left", size: 10, color: C.dim, alpha: ease(rg * 3) })
-    text(ctx, "short distance →", RG_X + RG_W - 8, RG_Y + 20, { size: 10, color: C.dim, alpha: ease(rg * 3) })
+    const axesOn = ease(rg * 3)
+    axes(ctx, RG_X, RG_Y, RG_W, RG_H, axesOn)
+    text(ctx, "g", RG_X, RG_Y - RG_H - 12, { align: "left", size: 10, color: C.dim, alpha: axesOn })
+    text(ctx, "log μ →", RG_X + RG_W - 4, RG_Y + 18, { size: 10, color: C.dim, alpha: axesOn })
     clipRgPlot(ctx, () => {
-      path(ctx, YM_RG, { color: C.orange, width: 2.4, dash: [5, 6], p: ease(rg), alpha: 0.7 })
+      path(ctx, YM_RG, { color: C.orange, width: 2.4, dash: [5, 6], p: Math.min(1, ease(rg) / 0.62), alpha: 0.85 })
     })
-    text(ctx, "RG running", 500, 126, { size: 12, color: C.orange, alpha: span(rg, 0.35, 0.7) })
-    text(ctx, "not in the proof", 500, 146, { size: 11, color: C.amber, alpha: span(rg, 0.5, 0.85) })
+    const labels = span(rg, 0.35, 0.75)
+    text(ctx, "IR", RG_X + 22, RG_Y - 14, { size: 11, color: C.dim, alpha: labels })
+    text(ctx, "Λ", RG_X + 22, RG_Y + 18, { font: "serif", size: 14, color: C.dim, alpha: labels })
+    text(ctx, "UV", RG_X + RG_W - 16, RG_Y - 14, { size: 11, color: C.dim, alpha: labels })
+    text(ctx, "one-loop", 528, 168, { size: 12, color: C.orange, alpha: span(rg, 0.45, 0.85) })
+    text(ctx, "OPE ≟ PT", 528, 188, { size: 11, color: C.amber, alpha: span(rg, 0.6, 1) })
 
     const spec = on(2) * (1 - ease(on(3)))
     drawSpectrum(ctx, 360, spec, on(2))
@@ -621,8 +629,8 @@ const yangMills: Explainer = {
     const verdict = ease(on(3))
     const rows = [
       ["Axioms", "checked", C.green],
-      ["UV completion", "unidentified", C.amber],
-      ["RG flow", "not explicit", C.amber],
+      ["OPE vs perturbation", "unmatched", C.amber],
+      ["RG coefficients", "not explicit", C.amber],
       ["Mass gap Δ", "unproved", C.rose],
     ] as const
     for (const [index, [label, verdictLabel, color]] of rows.entries()) {
