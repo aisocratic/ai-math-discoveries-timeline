@@ -16,7 +16,7 @@ import type { ProofStatus } from "./status"
 type FilmName =
   | "aes" | "eth" | "factoring" | "fermat" | "four-colours" | "hawk" | "isogeny" | "kepler" | "knuth" | "lattices"
   | "linear-programming" | "matrix-mult" | "navier-stokes" | "p-vs-np" | "riemann" | "robbins" | "six-sphere"
-  | "unique-games" | "unit-distance" | "vp-vnp"
+  | "unique-games" | "unit-distance" | "vp-vnp" | "yang-mills"
 
 /** Which wording the four headings take: a past result, a new one, a partial one or an open question. */
 type Era = "before" | "solved" | "partial" | "open"
@@ -203,10 +203,6 @@ const CARDS: Record<string, Record<string, Card>> = {
       changes: "It was the standard assumption behind statements of the form “this cannot be solved much faster than brute force”. A large part of fine-grained complexity is conditional on it.",
       reaction: { who: "MIT Hardness Group", text: "Titled its follow-up paper “ETH is Dead, Long Live SH”.", href: "https://arxiv.org/abs/2611.02650" },
     },
-    "Yang–Mills": {
-      kind: "update", title: "Yang–Mills Existence and Mass Gap",
-      note: "A committee chaired by David Gross finds that the construction gives a pure Yang–Mills theory satisfying the standard axioms. No mass gap is claimed or proved, so the Millennium problem stays open.",
-    },
   },
   "november-3-2026-an-upper-bound-for-matrix-multiplication": {
     "Matrix multiplication": {
@@ -215,6 +211,16 @@ const CARDS: Record<string, Record<string, Card>> = {
       means: "Two n×n matrices can be multiplied with exponent at most 9/4.",
       how: "OpenAI claimed the bound in October. Baitian Li, and then a second team, explained it in expositions written by people.",
       changes: "An upper bound shows how fast an algorithm can run. Settling the exact exponent also needs a proof that nothing does better, and that half is still only a claim.",
+    },
+  },
+  "november-10-2026-yangmills-a-construction-not-the-theory": {
+    "Yang–Mills": {
+      kind: "full", title: "Yang–Mills Existence and Mass Gap", film: "yang-mills", era: "partial",
+      hard: "The classical theory is easy to write down. Defining it as a four-dimensional quantum theory means a continuum limit whose short-distance coupling runs as the perturbative gauge theory does, then a mass gap in the infrared. That identification is the problem.",
+      means: "Clay asks for continuum Yang–Mills with a strictly positive mass gap. A Wightman theory obtained as a Wilson scaling limit, with a one-loop running but an OPE unmatched to perturbation theory and no unique infinite-volume limit, is not that result.",
+      how: "OpenAI handed a construction to a committee chaired by David Gross. The 10 November assessment finds a Wightman QFT as a scaling limit of Wilson lattice gauge theory, a one-loop running of the coupling, and an OPE with error bounds. It does not match the OPE to perturbation theory, does not prove uniqueness of the infinite-volume limit, claims no mass gap, and does not yet fully understand the proof.",
+      changes: "A kernel can certify axioms. Gross’s group calls the short-distance evidence substantial. Physicists are waiting for an RG account they can read, an OPE that matches perturbation theory, and a gap. The Millennium problem stays open. More Lean would not move it.",
+      reaction: { who: "Yang–Mills working group", text: "A Wightman theory as a Wilson scaling limit. No unique infinite-volume limit, no mass gap, and the committee does not yet fully understand the proof.", href: "https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf" },
     },
   },
   "november-20-2026-the-riemann-hypothesis": {

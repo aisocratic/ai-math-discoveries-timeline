@@ -482,6 +482,10 @@
       "title": "Yang–Mills working group: statements (KITP)"
     },
     {
+      "url": "https://www.claymath.org/millennium/yang-mills-the-mass-gap/",
+      "title": "Clay Mathematics Institute: Yang–Mills and the Mass Gap"
+    },
+    {
       "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
       "title": "OpenAI: A Proof of the Cycle Double Cover Conjecture"
     },
@@ -603,6 +607,11 @@
       "url": "https://scottaaronson.blog",
       "name": "Scott Aaronson",
       "note": "The clearest voice on what these results do and do not mean for complexity theory and cryptography."
+    },
+    {
+      "url": "https://www.kitp.ucsb.edu/statement-by-the-yangmills-working-group",
+      "name": "Yang–Mills working group",
+      "note": "David Gross's committee on the OpenAI construction: a Wilson scaling limit with one-loop running, no unique infinite-volume limit, no mass gap, and a proof they do not yet fully understand."
     },
     {
       "url": "https://metr.org/blog",

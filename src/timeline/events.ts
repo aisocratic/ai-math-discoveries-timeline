@@ -168,7 +168,6 @@ const MATH_EVENTS: readonly MathEvent[] = [
       { name: "Unique Games", solvedYear: 2026, result: "Proof released October 6", passage: "OpenAI’s October 6 release also included" },
       { name: "Riemann", scope: "Bound", result: "Partial bound proved", passage: "On October 6 OpenAI", duration: "167 years open" },
       { name: "Exponential Time Hypothesis", solvedYear: 2026, source: "https://mathcommunity.github.io/oai-math-revised/papers/The-Exponential-Time-Hypothesis-is-False-October-25-2026/", result: "Refuted October 26. Independent Lean build recorded October 29", passage: "**Complexity theory.** A", duration: "27 years" },
-      { name: "Yang–Mills", scope: "Partial", result: "Mass gap open", passage: "**Quantum field theory.**" },
     ],
     date: "Oct 2026",
     title: "The Exponential Time Hypothesis and Other October Results",
@@ -186,6 +185,16 @@ const MATH_EVENTS: readonly MathEvent[] = [
     ],
   },
   { id: "early-november-2026-ai-2027-starts-running-early", date: "Nov 5 to 10, 2026", title: "AI 2027 runs early", year: 2026, status: "context" },
+  {
+    id: "november-10-2026-yangmills-a-construction-not-the-theory",
+    date: "Nov 10, 2026",
+    title: "Yang–Mills, a Construction Not the Theory",
+    year: 2026,
+    status: "claimed",
+    results: [
+      { name: "Yang–Mills", scope: "Mass gap open", result: "Wilson scaling limit; OPE unmatched to PT; mass gap open", passage: "On October 26 OpenAI handed a claimed existence proof", duration: "Millennium problem since 2000" },
+    ],
+  },
   {
     id: "november-20-2026-the-riemann-hypothesis",
     results: [

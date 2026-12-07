@@ -282,7 +282,7 @@ Then, on October 26, OpenAI [announced three results](https://openai.com/index/b
 
 - **Harmonic analysis.** A [proof of the local smoothing conjecture](https://github.com/openai/math/blob/main/lean/docs/079.md) in every dimension, which implies the Kakeya and restriction conjectures. Formalized in Lean by OpenAI.
 - **Complexity theory.** A [proof that the Exponential Time Hypothesis is false](https://github.com/openai/math/blob/main/lean/docs/378.md). Russell Impagliazzo, Ramamohan Paturi and Ryan Williams are leading a review. A week later an MIT group posted a paper titled ["ETH is Dead, Long Live SH"](https://arxiv.org/abs/2611.02650), which treats the refutation as established and proposes what to assume instead.
-- **Quantum field theory.** A claimed existence proof for four-dimensional gauge theories, including Yang–Mills, handed to a committee chaired by David Gross. On November 10 the committee released the Lean code and [a 35-page assessment](https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf). It finds that the construction does give a pure Yang–Mills theory satisfying the standard axioms, that no mass gap is claimed or proved, and that the committee does not yet fully understand the proof. The Millennium problem asks for the mass gap, so it stays open.
+- **Quantum field theory.** A claimed existence proof for four-dimensional Yang–Mills, sent to a committee chaired by David Gross. Taken up on November 10.
 
 OpenAI released the ETH refutation on October 26. Its algorithm counts the satisfying assignments of a 3-SAT formula in subexponential time, so it also decides whether any assignment exists. On October 29, Zhao Han [recorded an independent build of the Lean proof](https://mathcommunity.github.io/oai-math-revised/papers/The-Exponential-Time-Hypothesis-is-False-October-25-2026/) and compared its statement with the solution module. The broader mathematical review continues.
 
@@ -309,6 +309,20 @@ On November 5, METR published [an assessment made from inside Anthropic](https:/
 - [forecasting research institute reviews how close recursive self improvement is](https://aisocratic.org/news/forecasting-research-institute-reviews-how-close-recursive-self-improvement-is)
 
 The sceptical reading is in our coverage too: most of METR's key evidence is redacted, and capability per research dollar is falling. Ten days later the argument acquired its strongest single data point.
+
+# November 10, 2026: Yang–Mills, a Construction Not the Theory
+
+On October 26 OpenAI handed a claimed existence proof for four-dimensional gauge theories, including Yang–Mills, to a committee chaired by David Gross. On November 10 the committee released the Lean code and [a 35-page assessment](https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf). In their judgment the submission constructs a Wightman quantum field theory as a scaling limit of four-dimensional Wilson lattice gauge theory. It does not prove that the infinite-volume limit is unique. It provides no evidence for or against a mass gap. The committee does not yet fully understand the proof.
+
+That is already enough to keep the Millennium problem open. The [Clay statement](https://www.claymath.org/millennium/yang-mills-the-mass-gap/) asks for a quantum Yang–Mills theory on four-dimensional Euclidean space and a mass gap Δ > 0. Jaffe and Witten treat a subsequential compactness limit as insufficient unless the limit has the required properties. The gap is why the lightest glueball is massive, why a coupling that is weak at short distances can confine at long ones, and why a dimensionful scale appears in a theory whose classical Lagrangian has none. None of that is proved.
+
+The ultraviolet is easier to overclaim. The assessment does describe a continuum limit: Wilson lattice gauge theory, spacing to zero, with the one-loop running of the bare coupling that asymptotic freedom requires, and an operator product expansion with error bounds. That is more than a list of axioms. It is not yet the identification a physicist would sign. The OPE is not shown to match a perturbative expansion. The renormalization coefficients are given in terms of the lattice RG maps used in the proof, not as explicit sums or integrals. Convergence of the ultraviolet limit is along a chosen sequence of spacings, not all of them. Gross’s group calls this substantial evidence that the construction describes Yang–Mills. Evidence is not the theory.
+
+The committee also released Lean. In this year's mathematics that has become the ticket to being taken seriously. It is the wrong ticket here. A quantum field theory is not a statement waiting to be checked. It is a machine for computing spectra, couplings and correlation functions, and for matching them onto the short-distance theory everyone already uses. Physicists are not waiting for the Osterwalder–Schrader axioms to compile. Formalization can wait. An RG account one can read, an OPE that matches perturbation theory, and a mass gap cannot.
+
+So the label is claimed, and the claim is larger than the result. The Millennium problem stays open. What would move the square is not more Lean.
+
+[Working group's statements at KITP](https://www.kitp.ucsb.edu/statement-by-the-yangmills-working-group)
 
 # November 20, 2026: The Riemann hypothesis
 
@@ -438,6 +452,8 @@ The physicist David Deutsch put the open question in one line, and addressed it 
 [Original post on X](https://x.com/i/status/2126673563579281566)
 
 That is the right test. Wiles's proof of Fermat mattered less for its conclusion than for the mathematics built to reach it. Nobody can yet say what the Riemann proof built.
+
+Yang–Mills is the same test from the other direction. A kernel can confirm that a construction satisfies a list of axioms. Gross’s group went further: a Wilson scaling limit, a one-loop running, an OPE with remainder bounds. Physicists still do not take that as the theory. They take an RG account they can read, an OPE that matches perturbation theory, and a spectrum they can compute. The Lean is optional. The physics is not.
 
 What it does not buy is the thing mathematicians say they want. A proof is supposed to leave people understanding more than before. On that measure Knuth's result in February, which a person proved and explained in a few pages, did more for its field than a certificate nobody can read. The year's results sit on a line between those two ends, and the honest label for each says where.
 
@@ -577,7 +593,7 @@ Everything above is record. This section is projection, and should be read as su
 
 **The forecasters.** The AI 2027 authors now all expect a superhuman AI researcher [during 2027](https://blog.aifutures.org/p/q35-timelines-update-looks-like-the). The Forecasting Research Institute's review is more cautious: its ensemble of models puts [about a one-in-three chance](https://forecastingresearch.org/research/recursive-self-improvement) on a sharp acceleration by the end of 2027, and about 60% by 2030. If METR's 3.6-month doubling held for thirteen more months, the 40-hour tasks of today would become tasks of roughly 500 hours, about three months of a person's full-time work. That last figure is our arithmetic on METR's trend, not METR's forecast, and METR itself warns that its measurements are straining.
 
-**What is left on the board.** Of the seven Millennium problems, Poincaré was solved by a person in 2003. Riemann has a machine-checked proof. Navier–Stokes has a machine-checked proof of the forced case and a claimed proof of the unforced one. Yang–Mills has a validated existence construction and no mass gap. P versus NP, Hodge and Birch–Swinnerton-Dyer remain open in general. The [October manuscripts](https://github.com/openai/math/blob/main/overview.tex) report results on Hodge for CM abelian varieties and on Birch–Swinnerton-Dyer for elliptic curves of low Selmer corank. Below that tier are the famous elementary problems: Collatz, Goldbach, twin primes.
+**What is left on the board.** Of the seven Millennium problems, Poincaré was solved by a person in 2003. Riemann has a machine-checked proof. Navier–Stokes has a machine-checked proof of the forced case and a claimed proof of the unforced one. Yang–Mills has a claimed Wilson scaling limit with one-loop running: the OPE is not matched to perturbation theory, the infinite-volume limit is not unique, and there is no mass gap. P versus NP, Hodge and Birch–Swinnerton-Dyer remain open in general. The [October manuscripts](https://github.com/openai/math/blob/main/overview.tex) report results on Hodge for CM abelian varieties and on Birch–Swinnerton-Dyer for elliptic curves of low Selmer corank. Below that tier are the famous elementary problems: Collatz, Goldbach, twin primes.
 
 **The mood.** People who build things for a living have started saying the word out loud.
 
